@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rudraarora12/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/rudraarora12/DSA/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/rudraarora12/DSA/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rudraarora12/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/rudraarora12/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Dynamic Programming
@@ -46,4 +47,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/rudraarora12/DSA/tree/master/0088-merge-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/rudraarora12/DSA/tree/master/0977-squares-of-a-sorted-array) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/rudraarora12/DSA/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
