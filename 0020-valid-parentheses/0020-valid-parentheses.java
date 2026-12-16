@@ -5,10 +5,9 @@ class Solution {
             if(c == '(') st.push(')');
             else if(c == '[') st.push(']');
             else if(c == '{') st.push('}');
-            else if(st.empty() || st.pop()!=c) return false;
+            else if(st.empty() || st.pop()!=c) return false; 
         }
         return st.empty();
-
         
     }
 }
