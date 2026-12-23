@@ -17,9 +17,9 @@ class Solution {
             currNode.next = prevNode;
             prevNode = currNode;
             currNode = newNode;
+            newNode = prevNode;
         }
         return prevNode;
         
     }
-    
 }
